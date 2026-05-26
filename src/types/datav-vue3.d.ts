@@ -1,0 +1,47 @@
+type DataVVue3 = typeof import('@kjgl77/datav-vue3')
+
+declare module '@vue/runtime-core' {
+  export interface GlobalComponents {
+    DvActiveRingChart: DataVVue3['ActiveRingChart']
+    DvBorderBox1: DataVVue3['BorderBox1']
+    DvBorderBox2: DataVVue3['BorderBox2']
+    DvBorderBox3: DataVVue3['BorderBox3']
+    DvBorderBox4: DataVVue3['BorderBox4']
+    DvBorderBox5: DataVVue3['BorderBox5']
+    DvBorderBox6: DataVVue3['BorderBox6']
+    DvBorderBox7: DataVVue3['BorderBox7']
+    DvBorderBox8: DataVVue3['BorderBox8']
+    DvBorderBox9: DataVVue3['BorderBox9']
+    DvBorderBox10: DataVVue3['BorderBox10']
+    DvBorderBox11: DataVVue3['BorderBox11']
+    DvBorderBox12: DataVVue3['BorderBox12']
+    DvBorderBox13: DataVVue3['BorderBox13']
+    DvButton: DataVVue3['Button']
+    DvCapsuleChart: DataVVue3['CapsuleChart']
+    DvCharts: DataVVue3['Charts']
+    DvConicalColumnChart: DataVVue3['ConicalColumnChart']
+    DvDecoration1: DataVVue3['Decoration1']
+    DvDecoration2: DataVVue3['Decoration2']
+    DvDecoration3: DataVVue3['Decoration3']
+    DvDecoration4: DataVVue3['Decoration4']
+    DvDecoration5: DataVVue3['Decoration5']
+    DvDecoration6: DataVVue3['Decoration6']
+    DvDecoration7: DataVVue3['Decoration7']
+    DvDecoration8: DataVVue3['Decoration8']
+    DvDecoration9: DataVVue3['Decoration9']
+    DvDecoration10: DataVVue3['Decoration10']
+    DvDecoration11: DataVVue3['Decoration11']
+    DvDecoration12: DataVVue3['Decoration12']
+    DvDigitalFlop: DataVVue3['DigitalFlop']
+    DvFlylineChart: DataVVue3['FlylineChart']
+    DvFlylineChartEnhanced: DataVVue3['FlylineChartEnhanced']
+    DvFullScreenContainer: DataVVue3['FullScreenContainer']
+    DvLoading: DataVVue3['Loading']
+    DvPercentPond: DataVVue3['PercentPond']
+    DvScrollBoard: DataVVue3['ScrollBoard']
+    DvScrollRankingBoard: DataVVue3['ScrollRankingBoard']
+    DvWaterLevelPond: DataVVue3['WaterLevelPond']
+  }
+}
+
+export {}
